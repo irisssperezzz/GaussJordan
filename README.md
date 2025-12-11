@@ -1,6 +1,6 @@
 # CSM: GAUSS-JORDAN ELIMINATION PROJECT (Square matrix solver)
 
-**_Progress:_** ![Progress](https://progress-bar.xyz/100)
+**_Progress:_** ![Progress](https://progress-bar.xyz/100/?title=done)
 
 An application to solve matrices through **Gauss-Jordan**
 Elimination Method of a Linear Equation with the integration
@@ -22,13 +22,15 @@ and by using an algorithm in solving the problem.
   Consequently, it is not needed to do back substitution
   to get the solution.
 
-## INSTALLATION
+## BUILD
 
-* Made use of an alternative compiling `auto-py-to-exe`
+* `TKinter` for GUI
+* Made use of an alternative compiling package `auto-py-to-exe` with 
+`PyInstaller`
 * Added requirements for dependencies
 * But the application is standalone, offline, and do not need external imports
 
-## ALGORITHM
+## ALGORITHM (credited to Murad Elarbi)
 
 * [refer to mechtutor's code algorithm and step-by-step
   solving method]
